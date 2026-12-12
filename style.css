@@ -1,0 +1,39 @@
+body {
+    margin: 0px;
+    padding: 0px;
+}
+
+#container {
+    position: relative;
+    background-color: rgb(165, 198, 238);
+    width: 960px;
+    height: 700px;
+    transform: translate(-50%);
+    left: 50%;
+
+
+}
+
+#men {
+    background-color: rgb(89, 105, 207);
+    width: 860px;
+    height: 60px;
+    padding: 50px;
+    display: flex;
+    gap: 100px;
+}
+
+.menu_pont {
+    width: 60px;
+    height: 60px;
+    background-color: black;
+    border: 3px solid white;
+    border-radius: 15px;
+    box-sizing: border-box;
+    transform: rotate(0deg) scale(1);
+    transition: 1s;
+}
+
+.menu_pont:hover {
+    transform: rotate(180deg) scale(1.3);
+}
