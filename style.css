@@ -37,3 +37,9 @@ body {
 .menu_pont:hover {
     transform: rotate(180deg) scale(1.3);
 }
+
+#block {
+    width: 100px;
+    height: 100px;
+    background-color: black;
+}
